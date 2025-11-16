@@ -1,0 +1,7 @@
+faster-whisper
+scenedetect
+pydub
+numpy
+opencv-python
+fer
+PyQt5
